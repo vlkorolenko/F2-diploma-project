@@ -15,10 +15,13 @@
 | **Вступ та науковий апарат** | [`docs/0_intro.md`](./0_intro.md) | **Done** | Актуальність, об'єкт, предмет, мета та 7 завдань за ДСТУ 3008:2015 |
 | **Розділ 1. Аналітика та вимоги** | [`docs/1_analysis.md`](./1_analysis.md) | **Done** | Конкурентний аналіз аналогів, моделі As-Is та To-Be |
 | **Монолітний Розділ 1 (.docx)** | [`F2_Diploma_Chapter1_Короленко.docx`](../F2_Diploma_Chapter1_Короленко.docx) | **Done** | Консолідований документ першого розділу (8+ сторінок) |
+| **Монолітний Розділ 1 та 2 (.docx)** | [`F2_Diploma_Chapter1_2_Короленко.docx`](../F2_Diploma_Chapter1_2_Короленко.docx) | **Done** | Консолідований документ Розділів 1 та 2 за ДСТУ 3008:2015 (20+ сторінок) |
 | **Специфікація вимог (SRS)** | [`docs/srs.md`](./srs.md) | **Done** | Інженерний контракт вимог за стандартом ISO/IEC/IEEE 29148 |
-| **Розділ 2. Архітектура (C4, ERD, Алгоритми)** | [`docs/2_design.md`](./2_design.md) | **Done** | C4 Model (L1-L3), ERD PostgreSQL, блок-схеми за ДСТУ |
+| **Розділ 2. Архітектура та дизайн** | [`docs/2_design.md`](./2_design.md) | **Done** | Специфікація архітектури, Use Cases, C4 (L1-L3), ERD, блок-схеми за ДСТУ |
+| **UML Use Case Diagram (CASE)** | [`docs/images/use_case_diagram.png`](./images/use_case_diagram.png) | **Done** | Експортована UML діаграма прецедентів у високій роздільності |
 | **API Контракт (OpenAPI 3.0)** | [`docs/api/openapi.yaml`](./api/openapi.yaml) | **Done** | Машинозчитуваний міжсервісний контракт OpenAPI 3.0 (YAML) |
 | **Архітектурні рішення (ADR)** | [`docs/adr/0001-choice-of-technology.md`](./adr/0001-choice-of-technology.md) | **Approved** | Затверджене рішення ADR-001 (Spoon + JGraphT vs Joern/JavaParser) |
+| **CI/CD Quality Gate** | [`.github/workflows/docs-linter.yml`](../.github/workflows/docs-linter.yml) | **Done** | Автоматизована валідація markdownlint-cli2 у GitHub Actions |
 | **Розділ 3. Реалізація** | [`docs/3_implementation.md`](./3_implementation.md) | In Progress | Опис структури пакетів та конвеєра збирання |
 | **Висновки** | [`docs/4_conclusions.md`](./4_conclusions.md) | Skeleton | Підсумкові результати проєкту |
 
